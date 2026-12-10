@@ -21,6 +21,7 @@
 - [Logiciel sur mesure pour les PME du BTP](https://www.solvex-automation.com/logiciel-sur-mesure-btp-mulhouse/) : chantiers, devis, factures, planning des employés et rentabilité réunis au même endroit, accessibles du bureau comme du chantier.
 - [Automatisation et intelligence artificielle pour les PME](https://www.solvex-automation.com/automatisation-ia-pme-mulhouse/) : suppression de la double saisie, relance des devis, tri des factures, suivi des demandes.
 - [Agent vocal IA pour artisans](https://www.solvex-automation.com/agent-vocal-artisans/) : un assistant téléphonique qui répond quand l'artisan est sur le chantier, note la demande et prend les rendez-vous.
+- [Démo de l'agent vocal pour artisans](https://www.solvex-automation.com/demo-agent-vocal-artisans/) : démo en ligne de l'agent vocal, proposée en partenariat avec VocaStork.
 - [Création de site web pour artisans et PME](https://www.solvex-automation.com/creation-site-web-artisans-mulhouse/) : sites rapides, pensés pour le référencement local et les demandes de devis.
 
 ## Secteurs et zones

@@ -28,13 +28,14 @@ input,textarea,select,button{font-family:inherit;}
   [data-brandname]{font-size:14px !important;letter-spacing:3px !important;}
   [data-navlinks]{gap:22px !important;}
 }
-@media(max-width:1040px){
+@media(max-width:1260px){
   [data-navlinks]{display:none !important;}
   [data-burger]{display:flex !important;}
   [data-brandname]{font-size:13px !important;letter-spacing:3px !important;}
   [data-brandname] [data-brandlong]{display:none;}
 }
-@media(min-width:1041px){ [data-mobilemenu]{display:none !important;} }
+@media(min-width:1261px){ [data-mobilemenu]{display:none !important;} }
+@media(min-width:1261px){ [data-navlinks]{gap:22px !important;} }
 
 /* La barre de navigation est collante : sans cette marge, un lien d'ancre
    (y compris les redirections 301 de _redirects) masque le titre derrière. */
@@ -74,6 +75,8 @@ transition-duration:.01ms!important;scroll-behavior:auto!important;}}
 .i28:focus{border-color:#050604;background:#fff;}
 .i29:focus{border-color:#050604;background:#fff;}
 .i30:hover{transform:scale(1.02);opacity:.9;}
+.i36:hover{background:rgba(255,255,255,.1);color:#fff;}
+.i37:hover{border-color:#fff;background:rgba(255,255,255,.14);color:#fff;}
 .i32:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.2);color:#fff;}
 .i33:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.2);color:#fff;}
 .i34:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.2);color:#fff;}
@@ -274,6 +277,7 @@ transition-duration:.01ms!important;scroll-behavior:auto!important;}}
       <a class="i4" href="#pour-qui" style="font-size:14px;color:#9BA09B;transition:color .2s;">Pour qui</a>
       <a class="i31" href="#actualites" style="font-size:14px;color:#9BA09B;transition:color .2s;">Actualités</a>
       <a class="i5" href="#faq" style="font-size:14px;color:#9BA09B;transition:color .2s;">Questions</a>
+      <a class="i36" href="/demo-agent-vocal-artisans/" style="font-size:13.5px;color:#fff;border:1px solid rgba(255,255,255,.3);padding:7px 16px;border-radius:980px;white-space:nowrap;transition:background .2s;">Démo</a>
       <a class="i6" href="#contact" style="background:#fff;color:#050604;padding:9px 20px;border-radius:980px;font-size:13.5px;font-weight:600;white-space:nowrap;transition:opacity .2s,transform .2s;">Parlons-en</a>
     </div>
     <button data-burger="" aria-label="Menu" style="display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:44px;height:44px;background:none;border:0;cursor:pointer;padding:0;">
@@ -288,6 +292,7 @@ transition-duration:.01ms!important;scroll-behavior:auto!important;}}
       <a data-mlink="" href="#realisations" style="font-size:20px;color:#fff;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);">Réalisations</a>
       <a data-mlink="" href="#pour-qui" style="font-size:20px;color:#fff;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);">Pour qui</a>
       <a data-mlink="" href="#actualites" style="font-size:20px;color:#fff;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);">Actualités</a>
+      <a data-mlink="" href="/demo-agent-vocal-artisans/" style="font-size:20px;color:#fff;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);">Démo agent vocal</a>
       <a data-mlink="" href="#faq" style="font-size:20px;color:#fff;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);">Questions</a>
       <a data-mlink="" href="#contact" style="margin-top:18px;background:#fff;color:#050604;padding:15px 24px;border-radius:980px;font-size:16px;font-weight:600;text-align:center;">Parlons-en</a>
     </div>
@@ -307,6 +312,7 @@ transition-duration:.01ms!important;scroll-behavior:auto!important;}}
     <p data-reveal="" data-delay="3" style="font-size:clamp(16px,1.7vw,19px);color:#9BA09B;max-width:56ch;margin:0 auto 44px;line-height:1.55;text-wrap:pretty;">Logiciels métier, sites web, automatisations et agents IA, conçus pour vous et pour votre fonctionnement.</p>
     <div data-reveal="" data-delay="4" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
       <a class="i7" href="#contact" style="background:#fff;color:#050604;padding:15px 32px;border-radius:980px;font-size:16px;white-space:nowrap;font-weight:600;transition:transform .3s cubic-bezier(.16,1,.3,1),opacity .2s;">Demander un audit gratuit</a>
+      <a class="i37" href="/demo-agent-vocal-artisans/" style="border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.08);color:#fff;padding:15px 32px;border-radius:980px;font-size:16px;white-space:nowrap;font-weight:600;transition:border-color .3s,background .3s;">Tester l'agent vocal</a>
       <a class="i8" href="#methode" style="border:1px solid rgba(255,255,255,.22);color:#fff;padding:15px 32px;border-radius:980px;font-size:16px;white-space:nowrap;font-weight:500;transition:border-color .3s,background .3s;">Comment ça marche</a>
     </div>
     <p data-reveal="" data-delay="5" style="margin:26px 0 0;font-size:13.5px;color:#6E736E;">30 à 45 minutes. Sans engagement. Sans jargon.</p>
@@ -461,6 +467,18 @@ transition-duration:.01ms!important;scroll-behavior:auto!important;}}
     </div>
     <div data-reveal="" style="margin:40px 0 0;"><a class="i7" href="/agence-transformation-digitale-mulhouse/" style="display:inline-block;background:#fff;color:#050604;padding:15px 32px;border-radius:980px;font-size:16px;font-weight:600;transition:transform .3s cubic-bezier(.16,1,.3,1),opacity .2s;">Tous nos services et secteurs →</a></div>
     <p data-reveal="" style="margin:28px 0 0;font-size:15.5px;color:#9BA09B;">Qui sommes-nous ? <a href="/a-propos/" style="color:#fff;">Découvrir Solvex Automation</a> · <a href="/blog/" style="color:#fff;">Lire nos conseils</a></p>
+  </div>
+</section>
+
+<section id="demo" style="padding:0 28px 150px;">
+  <div style="max-width:1200px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:32px;padding:clamp(36px,6vw,72px);">
+    <div data-reveal="" style="font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#9BA09B;margin-bottom:18px;">Démo</div>
+    <h2 data-reveal="" data-delay="1" style="font-size:clamp(28px,3.7vw,46px);line-height:1.12;font-weight:700;letter-spacing:-0.025em;max-width:22ch;margin:0 0 20px;">Testez l'agent vocal pour artisans.</h2>
+    <p data-reveal="" data-delay="2" style="color:#C4C8C4;font-size:18px;max-width:58ch;margin:0 0 36px;line-height:1.6;text-wrap:pretty;">Voyez comment un agent vocal répond au téléphone à votre place quand vous êtes sur un chantier. La démo est en ligne : vous la testez vous-même, sans rendez-vous.</p>
+    <div data-reveal="" data-delay="3" style="display:flex;gap:18px 24px;flex-wrap:wrap;align-items:center;">
+      <a class="i7" href="/demo-agent-vocal-artisans/" style="display:inline-block;background:#fff;color:#050604;padding:17px 36px;border-radius:980px;font-size:17px;font-weight:600;white-space:nowrap;transition:transform .3s cubic-bezier(.16,1,.3,1),opacity .2s;">Tester la démo</a>
+      <span style="font-size:14.5px;color:#9BA09B;">En partenariat avec VocaStork</span>
+    </div>
   </div>
 </section>
 
@@ -694,7 +712,7 @@ transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   <div style="max-width:1200px;margin:32px auto 0;padding-top:28px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;gap:22px 40px;flex-wrap:wrap;">
     <p style="margin:0;font-size:13.5px;color:#9BA09B;line-height:1.6;max-width:56ch;">Solvex Automation est une agence de transformation digitale sur mesure installée à Kingersheim, près de Mulhouse (Haut-Rhin) : sites web, logiciels, automatisations avec l'IA et agents vocaux pour les PME et les artisans.<br><span style="color:#D8DCD8;">Partenaire de la Fédération du BTP du Haut-Rhin</span></p>
     <p style="margin:0;font-size:13.5px;color:#9BA09B;line-height:1.6;">7 rue Philippe Weissenbacher, 68260 Kingersheim<br><a href="tel:+33637536197" style="font-size:13.5px;">06 37 53 61 97</a></p>
-    <nav aria-label="Pages du site" style="display:flex;gap:4px 40px;flex-wrap:wrap;"><div style="display:flex;flex-direction:column;gap:2px;"><a href="/agence-transformation-digitale-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Transformation digitale</a><a href="/logiciel-sur-mesure-btp-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Logiciel sur mesure BTP</a><a href="/automatisation-ia-pme-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Automatisation et IA</a><a href="/agent-vocal-artisans/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Agent vocal pour artisans</a><a href="/creation-site-web-artisans-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Site web pour artisans</a><a href="/a-propos/" style="font-size:13.5px;display:inline-block;padding:5px 0;">À propos</a><a href="/blog/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Blog</a></div><div style="display:flex;flex-direction:column;gap:2px;"><a href="/transformation-digitale-pme-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">PME de tous secteurs</a><a href="/transformation-digitale-btp-haut-rhin/" style="font-size:13.5px;display:inline-block;padding:5px 0;">BTP</a><a href="/transformation-digitale-industrie-pme-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Industrie et négoce</a><a href="/transformation-digitale-cabinets-et-services-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Cabinets et services</a><a href="/transformation-digitale-immobilier-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Immobilier</a><a href="/digitalisation-entreprise-haut-rhin/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Haut-Rhin : villes desservies</a></div></nav>
+    <nav aria-label="Pages du site" style="display:flex;gap:4px 40px;flex-wrap:wrap;"><div style="display:flex;flex-direction:column;gap:2px;"><a href="/agence-transformation-digitale-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Transformation digitale</a><a href="/logiciel-sur-mesure-btp-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Logiciel sur mesure BTP</a><a href="/automatisation-ia-pme-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Automatisation et IA</a><a href="/agent-vocal-artisans/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Agent vocal pour artisans</a><a href="/demo-agent-vocal-artisans/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Démo agent vocal</a><a href="/creation-site-web-artisans-mulhouse/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Site web pour artisans</a><a href="/a-propos/" style="font-size:13.5px;display:inline-block;padding:5px 0;">À propos</a><a href="/blog/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Blog</a></div><div style="display:flex;flex-direction:column;gap:2px;"><a href="/transformation-digitale-pme-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">PME de tous secteurs</a><a href="/transformation-digitale-btp-haut-rhin/" style="font-size:13.5px;display:inline-block;padding:5px 0;">BTP</a><a href="/transformation-digitale-industrie-pme-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Industrie et négoce</a><a href="/transformation-digitale-cabinets-et-services-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Cabinets et services</a><a href="/transformation-digitale-immobilier-alsace/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Immobilier</a><a href="/digitalisation-entreprise-haut-rhin/" style="font-size:13.5px;display:inline-block;padding:5px 0;">Haut-Rhin : villes desservies</a></div></nav>
   </div>
 </footer>
 <script>
