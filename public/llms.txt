@@ -8,7 +8,7 @@
 - Créée en décembre 2025 à Kingersheim
 - Fondateur : Damien Nass (https://www.linkedin.com/in/damien-nass/)
 - Fiche Google : https://share.google/YOaN2Va0tdfgpdnL1
-- Zone desservie : Mulhouse et son agglomération, Kingersheim, Colmar, Saint-Louis, Guebwiller, Thann, Cernay, Strasbourg, le Haut-Rhin et l'Alsace
+- Zone desservie : Mulhouse et son agglomération, Kingersheim, Colmar, Saint-Louis, Guebwiller, Thann, Cernay, Strasbourg, le Haut-Rhin, le Bas-Rhin et l'Alsace
 - Clients : PME et artisans de tous secteurs (bâtiment, industrie, négoce, services, cabinets, immobilier, commerce, associations), avec une spécialité dans le BTP
 - Équipe : 3 personnes (Damien Nass, fondateur ; Hugo et Rafik, développeurs)
 - Partenaire de la Fédération du BTP du Haut-Rhin
@@ -17,12 +17,13 @@
 
 ## Services
 
-- [Agence de transformation digitale sur mesure à Mulhouse](https://www.solvex-automation.com/agence-transformation-digitale-mulhouse/) : page principale, présente tous les services, les secteurs et la démarche en 4 étapes (écouter, cadrer, développer, suivre).
-- [Logiciel sur mesure pour les PME du BTP](https://www.solvex-automation.com/logiciel-sur-mesure-btp-mulhouse/) : chantiers, devis, factures, planning des employés et rentabilité réunis au même endroit, accessibles du bureau comme du chantier.
+- [Agence de transformation digitale sur mesure à Mulhouse](https://www.solvex-automation.com/agence-transformation-digitale-mulhouse/) : page principale : conseil informatique, audit des outils actuels et feuille de route, puis tous les services, les secteurs et la démarche en 4 étapes (écouter, cadrer, développer, suivre).
+- [Logiciel sur mesure pour les PME du BTP](https://www.solvex-automation.com/logiciel-sur-mesure-btp-mulhouse/) : chantiers, devis, factures, planning des employés et rentabilité réunis au même endroit, accessibles du bureau comme du chantier. Méthode : audit, maquette, livraison par modules. Zone : Mulhouse, Colmar, Strasbourg, Haut-Rhin et Bas-Rhin.
+- [Développement logiciel sur mesure en Alsace](https://www.solvex-automation.com/developpement-logiciel-sur-mesure-alsace/) : logiciels sur mesure pour les entreprises de tous secteurs à Mulhouse, Colmar et Strasbourg ; exemples par secteur ; méthode : audit, maquette, livraison par modules.
 - [Automatisation et intelligence artificielle pour les PME](https://www.solvex-automation.com/automatisation-ia-pme-mulhouse/) : suppression de la double saisie, relance des devis, tri des factures, suivi des demandes.
-- [Agent vocal IA pour artisans](https://www.solvex-automation.com/agent-vocal-artisans/) : un assistant téléphonique qui répond quand l'artisan est sur le chantier, note la demande et prend les rendez-vous.
-- [Démo de l'agent vocal pour artisans](https://www.solvex-automation.com/demo-agent-vocal-artisans/) : démo en ligne de l'agent vocal, proposée en partenariat avec VocaStork.
-- [Création de site web pour artisans et PME](https://www.solvex-automation.com/creation-site-web-artisans-mulhouse/) : sites rapides, pensés pour le référencement local et les demandes de devis.
+- [Agent vocal IA pour artisans](https://www.solvex-automation.com/agent-vocal-artisans/) : un assistant vocal IA qui répond quand l'artisan (plombier, électricien et autres métiers du bâtiment) est sur le chantier, note la demande, prend les messages et les demandes de devis par téléphone, et prend les rendez-vous.
+- [Démo de l'agent vocal pour artisans](https://www.solvex-automation.com/demo-agent-vocal-artisans/) : démo en ligne de l'agent vocal pour artisans.
+- [Création de site web pour artisans et PME](https://www.solvex-automation.com/creation-site-web-artisans-mulhouse/) : pages métiers, zone d'intervention, formulaire de devis, cohérence avec la fiche Google, sites rapides pensés pour le référencement local.
 
 ## Secteurs et zones
 
